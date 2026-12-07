@@ -334,6 +334,8 @@
 
 ## JavaScript 
 
+- [kjanas/ha-homelab-map](https://github.com/kjanas/ha-homelab-map) - A live, hand-placed map of your homelab for Home Assistant – racks, devices, ports, disks, fans and animated network cables.
+- [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Self-hosted audiobook and podcast server
 - [juju35/ha-parcel](https://github.com/juju35/ha-parcel) - Home Assistant integration for Parcel: track and add deliveries, with a bundled Lovelace card
 - [JohannDeon/jellyfin-plugin-theme-studio](https://github.com/JohannDeon/jellyfin-plugin-theme-studio) - 
 - [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) - Set Up an AI-Powered Full-Service Law Firm in 90 Seconds
@@ -542,6 +544,9 @@
 
 ## Python 
 
+- [arr-mcps/autobrr-mcp](https://github.com/arr-mcps/autobrr-mcp) - Model Context Protocol for autobrr/autobrr
+- [arr-mcps/qui-mcp](https://github.com/arr-mcps/qui-mcp) - Model Context Protocol for autobrr/qui
+- [Rigare/papra-mcp](https://github.com/Rigare/papra-mcp) - MCP server for the [Papra](https://papra.app) document management API.
 - [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - Turn your documents into a Markdown wiki you can read, that answers with citations. Works with any LLM provider, Ollama included. CROW: 99.5% right note read vs 79%, 1.6× faster ingest, 63% fewer LLM 
 - [SokolskyNikita/mysa-homeassistant](https://github.com/SokolskyNikita/mysa-homeassistant) - Home Assistant / HACS integration for Mysa thermostats, powered by mysa-client. Local HomeKit control with optional cloud features.
 - [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) - Paket Tracker für Home Assistant: DHL, DPD, GLS, Hermes, UPS sowie Amazon-, eBay- und AliExpress-Bestellungen aus E-Mails – mit eigener Dashboard-Karte, Kalender und Push
@@ -975,6 +980,7 @@
 
 ## TypeScript 
 
+- [bardesss/arr-mcp](https://github.com/bardesss/arr-mcp) - One MCP server for the whole self-hosted media stack: Radarr, Sonarr, Whisparr, Lidarr, Prowlarr, Bazarr, Jellyfin, Emby, Plex, Seerr, SABnzbd, NZBGet, Transmission, qBittorrent, Deluge, Profilarr, Cl
 - [henfrydls/actual-budget-mcp](https://github.com/henfrydls/actual-budget-mcp) - MCP server for Actual Budget. Query and manage your personal finances through Claude
 - [open-parcels/open-parcels](https://github.com/open-parcels/open-parcels) - Self-hosted parcel and order tracking: about 90 carriers, shipping-mail parsing, live courier map, delivery calendar, Home Assistant integration
 - [ithinuel/papra](https://github.com/ithinuel/papra) - The minimalistic document archiving platform.
