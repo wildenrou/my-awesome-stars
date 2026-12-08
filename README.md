@@ -191,6 +191,7 @@
 
 ## C++ 
 
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [DerekSeaman/irk-capture](https://github.com/DerekSeaman/irk-capture) - An ESPHome package to capture Apple and Android Bluetooth IRKs
 - [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) - qBittorrent BitTorrent client
 - [TCB13/LoFloccus](https://github.com/TCB13/LoFloccus) - Sync Floccus' browser bookmarks to a local folder / any cloud.
@@ -334,6 +335,8 @@
 
 ## JavaScript 
 
+- [PhantomPhoton/Setup-Codes](https://github.com/PhantomPhoton/Setup-Codes) - HACS custom integration that keeps pairing / setup codes for Matter, HomeKit, and Z-Wave devices and shows them in a sidebar panel
+- [ToolAndDieGuy/functions-board](https://github.com/ToolAndDieGuy/functions-board) - Every job your Home Assistant does on one board: its automations, scripts, helpers and devices, wired from their own configs. Then find what's broken, try changes in a sandbox without touching your ho
 - [kjanas/ha-homelab-map](https://github.com/kjanas/ha-homelab-map) - A live, hand-placed map of your homelab for Home Assistant – racks, devices, ports, disks, fans and animated network cables.
 - [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Self-hosted audiobook and podcast server
 - [juju35/ha-parcel](https://github.com/juju35/ha-parcel) - Home Assistant integration for Parcel: track and add deliveries, with a bundled Lovelace card
@@ -544,6 +547,8 @@
 
 ## Python 
 
+- [bisman-automations/ha-homekit-extended](https://github.com/bisman-automations/ha-homekit-extended) - HomeKit accessory types Home Assistant's HomeKit Bridge can't build
+- [calielc/coffee-brew-detector](https://github.com/calielc/coffee-brew-detector) - Home Assistant integration that counts coffee maker actions from the power curve
 - [arr-mcps/autobrr-mcp](https://github.com/arr-mcps/autobrr-mcp) - Model Context Protocol for autobrr/autobrr
 - [arr-mcps/qui-mcp](https://github.com/arr-mcps/qui-mcp) - Model Context Protocol for autobrr/qui
 - [Rigare/papra-mcp](https://github.com/Rigare/papra-mcp) - MCP server for the [Papra](https://papra.app) document management API.
@@ -792,7 +797,7 @@
 - [thlucas1/homeassistantcomponent_spotifyplus](https://github.com/thlucas1/homeassistantcomponent_spotifyplus) - Home Assistant integration for Spotify Player control, services, and soundtouchplus integration support.
 - [waffelheld/dlink-device-tracker](https://github.com/waffelheld/dlink-device-tracker) - Device Tracker for D-Link Routers/APs for Home Assistant using HNAP
 - [ldotlopez/ha-hnap-device](https://github.com/ldotlopez/ha-hnap-device) - Home Assistant component for HNAP devices
-- [ldotlopez/python-hnap](https://github.com/ldotlopez/python-hnap) - Generic HNAP client and specialized clients for  motion sensorts, sirens, routers, water detectors and more.
+- [ldotlopez/python-hnap](https://github.com/ldotlopez/python-hnap) - Generic HNAP client and specialized clients for motion sensors, sirens, routers, water detectors and more.
 - [ageof/MyDlink-API-Python](https://github.com/ageof/MyDlink-API-Python) - MyDlink Cloud Python API
 - [lwbeam/water_sensors](https://github.com/lwbeam/water_sensors) - Python script to monitor orphaned D-Link DCH-S160 water sensor.
 - [vingerha/gtfs2](https://github.com/vingerha/gtfs2) - Support GTFS in Home Assistant GUI-only
@@ -885,7 +890,7 @@
 - [UwUDev/francisca](https://github.com/UwUDev/francisca) - High-performance indexer for services using the U2P system written in Rust
 - [regulatedsyntax/qbfrt](https://github.com/regulatedsyntax/qbfrt) - qBittorrent fastresume tools
 - [pkolaczk/fclones](https://github.com/pkolaczk/fclones) - Efficient Duplicate File Finder
-- [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - 🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool
+- [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) - 🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [ReagentX/imessage-exporter](https://github.com/ReagentX/imessage-exporter) - Export iMessage data + run iMessage Diagnostics
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
