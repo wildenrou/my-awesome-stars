@@ -267,6 +267,7 @@
 
 ## Go 
 
+- [arkeep-io/arkeep](https://github.com/arkeep-io/arkeep) - Self-hosted backup management for multiple servers. Built on Restic and Rclone, with Docker volume discovery and a central web UI.
 - [drumandbytes/momentarr](https://github.com/drumandbytes/momentarr) - Caching, serialising proxy for FlareSolverr-compatible Cloudflare solvers — reuses cf_clearance over plain HTTP and runs one browser solve at a time.
 - [LoveMHz/Efest6bay](https://github.com/LoveMHz/Efest6bay) - Go library for interacting with the Efest Bluetooth enabled 6 bay battery charger.
 - [wizier/airvault](https://github.com/wizier/airvault) - Self-hosted backup server for iPhone
@@ -394,7 +395,7 @@
 - [pfcao/abookmark](https://github.com/pfcao/abookmark) - Advanced bookmark & tab manager
 - [Angeloyo/paywallhub-chrome-extension](https://github.com/Angeloyo/paywallhub-chrome-extension) - Chrome extension to remove paywalls, ads, popups and blocked content easily.
 - [alexa-samples/skill-sample-nodejs-audio-player](https://github.com/alexa-samples/skill-sample-nodejs-audio-player) - An Alexa Skill Sample showing how to play long form audio in 3P-skills
-- [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) - Home Assistant custom component for real-time viewing of almost any camera stream using WebRTC and other technologies.
+- [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) - Home Assistant integration and dashboard card for low-latency camera streaming, powered by go2rtc
 - [stengland/alexa-mpd-skill](https://github.com/stengland/alexa-mpd-skill) - A simple Alexa skill for controlling MPD
 - [ttop32/MouseTooltipTranslator](https://github.com/ttop32/MouseTooltipTranslator) - Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, H
 - [ping-localhost/seventeen-track-card](https://github.com/ping-localhost/seventeen-track-card) - Lovelace Companion card for sensor.seventeentrack
@@ -547,12 +548,14 @@
 
 ## Python 
 
+- [oculusdrifts/HomeAssistant-rclone](https://github.com/oculusdrifts/HomeAssistant-rclone) - Use any rclone remote as a Home Assistant backup location: SFTP, WebDAV, S3, pCloud, Dropbox, Filen and more
+- [tellok/ha-apple-find](https://github.com/tellok/ha-apple-find) - Apple Find, a native Find My integration for Home Assistant
 - [bisman-automations/ha-homekit-extended](https://github.com/bisman-automations/ha-homekit-extended) - HomeKit accessory types Home Assistant's HomeKit Bridge can't build
 - [calielc/coffee-brew-detector](https://github.com/calielc/coffee-brew-detector) - Home Assistant integration that counts coffee maker actions from the power curve
 - [arr-mcps/autobrr-mcp](https://github.com/arr-mcps/autobrr-mcp) - Model Context Protocol for autobrr/autobrr
 - [arr-mcps/qui-mcp](https://github.com/arr-mcps/qui-mcp) - Model Context Protocol for autobrr/qui
 - [Rigare/papra-mcp](https://github.com/Rigare/papra-mcp) - MCP server for the [Papra](https://papra.app) document management API.
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - Turn your documents into a Markdown wiki you can read, that answers with citations. Works with any LLM provider, Ollama included. CROW: 99.5% right note read vs 79%, 1.6× faster ingest, 63% fewer LLM 
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
 - [SokolskyNikita/mysa-homeassistant](https://github.com/SokolskyNikita/mysa-homeassistant) - Home Assistant / HACS integration for Mysa thermostats, powered by mysa-client. Local HomeKit control with optional cloud features.
 - [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) - Paket Tracker für Home Assistant: DHL, DPD, GLS, Hermes, UPS sowie Amazon-, eBay- und AliExpress-Bestellungen aus E-Mails – mit eigener Dashboard-Karte, Kalender und Push
 - [ha-parcel-integrations/ha-parcel-aggregator](https://github.com/ha-parcel-integrations/ha-parcel-aggregator) - Roll up every ha-parcel-integrations carrier into one set of Home Assistant sensors and events
@@ -963,6 +966,7 @@
 
 ## Swift 
 
+- [baabaadeftly/FindMySyncMQTT](https://github.com/baabaadeftly/FindMySyncMQTT) - Attempt to bring the code up to speed for latest HA
 - [naniguggilapu/frigateane](https://github.com/naniguggilapu/frigateane) - Run Frigate object detection on Apple Neural Engine — native macOS app with one-window setup for MQTT/Home Assistant, storage, cameras & models
 - [doctorspreter/HealthPit](https://github.com/doctorspreter/HealthPit) - Healthdata sync with Apple Health, Home Assistant, Gympit etc.
 - [vgmoose/OpenBackupExtractor](https://github.com/vgmoose/OpenBackupExtractor) - A free program for extracting data (like voicemails) from iPhone and iPad backups.
@@ -1070,6 +1074,7 @@
 - [mikevanes/spotify-card-v2](https://github.com/mikevanes/spotify-card-v2) - Spotify playlist card for Home Assistant card
 - [Qwyntex/doubleshift](https://github.com/Qwyntex/doubleshift) - Obsidian Plugin to open the command palette by pressing shift twice
 - [pavlobu/deskreen](https://github.com/pavlobu/deskreen) - Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
+- [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent) - The sleekest looking WEBUI for qBittorrent made with Vuejs!
 - [vrtmrz/obsidian-livesync](https://github.com/vrtmrz/obsidian-livesync) - 
 - [Dictionarry-Hub/profilarr](https://github.com/Dictionarry-Hub/profilarr) - Configuration Management Platform for Radarr/Sonarr
 - [jbrodriguez/unbalance](https://github.com/jbrodriguez/unbalance) - Go/React/Tailwind app to move folders/files between Unraid disks
@@ -1106,7 +1111,6 @@
 
 - [jellyfin-archive/jellyamp](https://github.com/jellyfin-archive/jellyamp) - Desktop client for listening to music from a Jellyfin server
 - [kyaustad/raidash](https://github.com/kyaustad/raidash) - Simple, stylized dashboard for your UnRaid server with shortcuts and basic stats
-- [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent) - The sleekest looking WEBUI for qBittorrent made with Vuejs!
 - [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) - An Open Source YouTube app for privacy
 - [homer-dashboard/homer](https://github.com/homer-dashboard/homer) - A very simple static homepage for your server.
 
