@@ -294,7 +294,6 @@
 - [icereed/paperless-gpt](https://github.com/icereed/paperless-gpt) - Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI
 - [stashapp/stash](https://github.com/stashapp/stash) - An organizer for your porn, written in Go.  Documentation:  https://docs.stashapp.cc
 - [ncarlier/webhookd](https://github.com/ncarlier/webhookd) - A minimalist, powerful webhook server designed to easily trigger shell scripts and run external processes via HTTP requests.
-- [0x2E/fusion](https://github.com/0x2E/fusion) - A lightweight, self-hosted friendly RSS reader
 - [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) - A Home Assistant, native app for desktop/laptop devices.
 - [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) - Easily sideload the IPA to AppleTV
 - [aetaric/checkrr](https://github.com/aetaric/checkrr) - Checkrr Scans your library files for corrupt media and optionally replaces the files via sonarr and radarr
@@ -548,6 +547,8 @@
 
 ## Python 
 
+- [juju35/ha-findmy](https://github.com/juju35/ha-findmy) - Home Assistant integration for Apple Find My (iPhone, iPad, Mac, AirPods, AirTag) — device trackers, battery, play sound, lost mode
+- [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [oculusdrifts/HomeAssistant-rclone](https://github.com/oculusdrifts/HomeAssistant-rclone) - Use any rclone remote as a Home Assistant backup location: SFTP, WebDAV, S3, pCloud, Dropbox, Filen and more
 - [tellok/ha-apple-find](https://github.com/tellok/ha-apple-find) - Apple Find, a native Find My integration for Home Assistant
 - [bisman-automations/ha-homekit-extended](https://github.com/bisman-automations/ha-homekit-extended) - HomeKit accessory types Home Assistant's HomeKit Bridge can't build
@@ -1071,6 +1072,7 @@
 - [t0bst4r/home-assistant-matter-hub](https://github.com/t0bst4r/home-assistant-matter-hub) - Publish your Home-Assistant Instance using Matter.
 - [Luligu/matterbridge-hass](https://github.com/Luligu/matterbridge-hass) - Matterbridge Home Assistant plugin
 - [thlucas1/spotifyplus_card](https://github.com/thlucas1/spotifyplus_card) - Home Assistant UI card that supports features unique to the SpotifyPlus custom integration.
+- [0x2E/fusion](https://github.com/0x2E/fusion) - A lightweight, self-hosted friendly RSS reader
 - [mikevanes/spotify-card-v2](https://github.com/mikevanes/spotify-card-v2) - Spotify playlist card for Home Assistant card
 - [Qwyntex/doubleshift](https://github.com/Qwyntex/doubleshift) - Obsidian Plugin to open the command palette by pressing shift twice
 - [pavlobu/deskreen](https://github.com/pavlobu/deskreen) - Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
