@@ -216,7 +216,7 @@
 
 ## ai-agents 
 
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) - Set Up an AI-Powered Full-Service Law Firm in 90 Seconds
 - [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem
@@ -271,6 +271,7 @@
 
 ## automation 
 
+- [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
 - [ToolAndDieGuy/functions-board](https://github.com/ToolAndDieGuy/functions-board) - Every job your Home Assistant does on one board: its automations, scripts, helpers and devices, wired from their own configs. Then find what's broken, try changes in a sandbox without touching your ho
 - [Themearr/themearr](https://github.com/Themearr/themearr) - Automatic movie theme song downloader for Plex, Jellyfin, Emby and Kodi. Reads your movie library from either Plex or Radarr and writes a theme.mp3 into every movie folder. Self-hosted, arr-style: hea
 - [Mincka/spotcast](https://github.com/Mincka/spotcast) - Start and transfer Spotify playback on idle Chromecast and Connect devices, on top of the official Home Assistant Spotify integration.
@@ -410,7 +411,7 @@
 
 ## claude-code 
 
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [heyhuynhgiabuu/proxypal](https://github.com/heyhuynhgiabuu/proxypal) - A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. Wraps CLIProxyAPI with a clean UI for managing connections and tracking usage.
 - [dinglebear-ai/unraid](https://github.com/dinglebear-ai/unraid) - Query, monitor, and manage Unraid servers via GraphQL API through MCP tools. Supports system info, Docker, VMs, array/parity, notifications, plugins, rclone, and live telemetry.
 - [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
@@ -510,6 +511,8 @@
 
 ## docker 
 
+- [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
+- [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [arkeep-io/arkeep](https://github.com/arkeep-io/arkeep) - Self-hosted backup management for multiple servers. Built on Restic and Rclone, with Docker volume discovery and a central web UI.
 - [open-parcels/open-parcels](https://github.com/open-parcels/open-parcels) - Self-hosted parcel and order tracking: about 90 carriers, shipping-mail parsing, live courier map, delivery calendar, Home Assistant integration
 - [Themearr/themearr](https://github.com/Themearr/themearr) - Automatic movie theme song downloader for Plex, Jellyfin, Emby and Kodi. Reads your movie library from either Plex or Radarr and writes a theme.mp3 into every movie folder. Self-hosted, arr-style: hea
@@ -601,6 +604,7 @@
 
 ## fastapi 
 
+- [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [anym001/healthlog](https://github.com/anym001/healthlog) - Self-hosted Apple Health analysis on your own hardware — no cloud, no tracking
 - [coaxk/subarr](https://github.com/coaxk/subarr) - The coordination, measurement, and quality layer that subgen never had. A peer service for the *arr family that adds calibrated audio-language detection, provider success leaderboards, and (v1.1) an i
 
@@ -661,6 +665,7 @@
 
 ## git 
 
+- [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
 - [Poeschl/Hassio-Addons](https://github.com/Poeschl/Hassio-Addons) - The repository for my Home Assistant Supervisor Add-ons.
 - [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) - :file_folder: Universal File Management Platform (for humans and agents)
 - [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders.
@@ -762,6 +767,9 @@
 
 ## home-assistant 
 
+- [hybridtech-br/hybrid-airtag](https://github.com/hybridtech-br/hybrid-airtag) - Home Assistant custom integration for Apple Find My network accessories, including AirTags.
+- [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
+- [juju35/ha-findmy](https://github.com/juju35/ha-findmy) - Home Assistant integration for Apple Find My (iPhone, iPad, Mac, AirPods, AirTag) — device trackers, battery, play sound, lost mode
 - [oculusdrifts/HomeAssistant-rclone](https://github.com/oculusdrifts/HomeAssistant-rclone) - Use any rclone remote as a Home Assistant backup location: SFTP, WebDAV, S3, pCloud, Dropbox, Filen and more
 - [tellok/ha-apple-find](https://github.com/tellok/ha-apple-find) - Apple Find, a native Find My integration for Home Assistant
 - [PhantomPhoton/Setup-Codes](https://github.com/PhantomPhoton/Setup-Codes) - HACS custom integration that keeps pairing / setup codes for Matter, HomeKit, and Z-Wave devices and shows them in a sidebar panel
@@ -1017,7 +1025,7 @@
 
 ## knowledge-graph 
 
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [logseq/logseq](https://github.com/logseq/logseq) - A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV
 
 ## kotlin 
@@ -1062,7 +1070,7 @@
 
 ## llm 
 
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [dinglebear-ai/unraid](https://github.com/dinglebear-ai/unraid) - Query, monitor, and manage Unraid servers via GraphQL API through MCP tools. Supports system info, Docker, VMs, array/parity, notifications, plugins, rclone, and live telemetry.
 - [roelven/linkwarden-tag-cleanup](https://github.com/roelven/linkwarden-tag-cleanup) - Complete toolkit for cleaning up and maintaining consistent tags in Linkwarden instances with LLM-based auto-tagging
 - [NasAndNora/obsidian-http-mcp](https://github.com/NasAndNora/obsidian-http-mcp) - First HTTP-native MCP server for Obsidian - Compatible with any MCP client (Claude Code, Codex, Gemini, etc.) without stdio bugs
@@ -1114,7 +1122,7 @@
 
 ## markdown 
 
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [coddingtonbear/icloud-md](https://github.com/coddingtonbear/icloud-md) - Your Apple Notes as real Markdown files, on any OS, bidirectionally synced with a `git`-flavored CLI
 - [ezwep/chatgpt-exporter](https://github.com/ezwep/chatgpt-exporter) - Self-hosted ChatGPT backup tool — export all your conversations, projects (with files), and custom GPTs as JSON, Markdown and HTML. Zero dependencies, runs locally with a web UI.
 - [alxnbl/onenote-md-exporter](https://github.com/alxnbl/onenote-md-exporter) - ConsoleApp to export OneNote notebooks to Markdown formats
@@ -1130,7 +1138,7 @@
 
 - [bardesss/arr-mcp](https://github.com/bardesss/arr-mcp) - One MCP server for the whole self-hosted media stack: Radarr, Sonarr, Whisparr, Lidarr, Prowlarr, Bazarr, Jellyfin, Emby, Plex, Seerr, SABnzbd, NZBGet, Transmission, qBittorrent, Deluge, Profilarr, Cl
 - [henfrydls/actual-budget-mcp](https://github.com/henfrydls/actual-budget-mcp) - MCP server for Actual Budget. Query and manage your personal finances through Claude
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [bertel2020/HA-Housekeeper](https://github.com/bertel2020/HA-Housekeeper) - Home Assistant housekeeping: find broken references, orphaned entities and failing automations – fix only after confirmation, with backup and undo.
 - [nadeo360/friedafetch](https://github.com/nadeo360/friedafetch) - Frieda – MCP connector for iCloud: calendars, contacts, mail and notes for Home Assistant (HACS integration)
 - [Vaquill-AI/canlii-mcp](https://github.com/Vaquill-AI/canlii-mcp) - MCP server for the CanLII Canadian legal database. Hosted at canlii-mcp.vaquill.ai. Works with Claude, Cursor, VS Code, Windsurf.
@@ -1153,6 +1161,7 @@
 
 - [bardesss/arr-mcp](https://github.com/bardesss/arr-mcp) - One MCP server for the whole self-hosted media stack: Radarr, Sonarr, Whisparr, Lidarr, Prowlarr, Bazarr, Jellyfin, Emby, Plex, Seerr, SABnzbd, NZBGet, Transmission, qBittorrent, Deluge, Profilarr, Cl
 - [henfrydls/actual-budget-mcp](https://github.com/henfrydls/actual-budget-mcp) - MCP server for Actual Budget. Query and manage your personal finances through Claude
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [Vaquill-AI/canlii-mcp](https://github.com/Vaquill-AI/canlii-mcp) - MCP server for the CanLII Canadian legal database. Hosted at canlii-mcp.vaquill.ai. Works with Claude, Cursor, VS Code, Windsurf.
 - [Alhwyn/canlii-mcp](https://github.com/Alhwyn/canlii-mcp) - canlii mcp for people in law in canada
 - [dinglebear-ai/unraid](https://github.com/dinglebear-ai/unraid) - Query, monitor, and manage Unraid servers via GraphQL API through MCP tools. Supports system info, Docker, VMs, array/parity, notifications, plugins, rclone, and live telemetry.
@@ -1167,6 +1176,7 @@
 
 ## monitoring 
 
+- [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
 - [HA-Pulse/home-assistant-global-health-score](https://github.com/HA-Pulse/home-assistant-global-health-score) - The open standard for Home Assistant instance health monitoring.
 - [dkwolf1/ha-ziggo-modem](https://github.com/dkwolf1/ha-ziggo-modem) - Home Assistant integration for Ziggo (Sagemcom) modems with cable diagnostics, DOCSIS signal monitoring and local API support
 - [nielash/cloneassistant](https://github.com/nielash/cloneassistant) - Control and monitor your recurring Rclone jobs from Home Assistant dashboards.
@@ -1288,6 +1298,7 @@
 
 ## others 
 
+- [dapuzz/changedetection](https://github.com/dapuzz/changedetection) - Custom component homeassistant changedetector
 - [baabaadeftly/FindMySyncMQTT](https://github.com/baabaadeftly/FindMySyncMQTT) - Attempt to bring the code up to speed for latest HA
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [arr-mcps/autobrr-mcp](https://github.com/arr-mcps/autobrr-mcp) - Model Context Protocol for autobrr/autobrr
@@ -1829,6 +1840,8 @@
 
 ## python 
 
+- [juju35/ha-findmy](https://github.com/juju35/ha-findmy) - Home Assistant integration for Apple Find My (iPhone, iPad, Mac, AirPods, AirTag) — device trackers, battery, play sound, lost mode
+- [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [JeanMarc-Labs/ha-config-auditor](https://github.com/JeanMarc-Labs/ha-config-auditor) - Home Assistant Config Auditor (H.A.C.A) Custom Integration
 - [lonlazer/ha-alexa-todo-lists](https://github.com/lonlazer/ha-alexa-todo-lists) - Sync Alexa To-Do and Shopping list with Home Assistant
 - [coaxk/subarr](https://github.com/coaxk/subarr) - The coordination, measurement, and quality layer that subgen never had. A peer service for the *arr family that adds calibrated audio-language detection, provider success leaderboards, and (v1.1) an i
@@ -1880,7 +1893,7 @@
 
 ## rag 
 
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 
@@ -1957,9 +1970,10 @@
 
 ## self-hosted 
 
+- [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [arkeep-io/arkeep](https://github.com/arkeep-io/arkeep) - Self-hosted backup management for multiple servers. Built on Restic and Rclone, with Docker volume discovery and a central web UI.
 - [bardesss/arr-mcp](https://github.com/bardesss/arr-mcp) - One MCP server for the whole self-hosted media stack: Radarr, Sonarr, Whisparr, Lidarr, Prowlarr, Bazarr, Jellyfin, Emby, Plex, Seerr, SABnzbd, NZBGet, Transmission, qBittorrent, Deluge, Profilarr, Cl
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [open-parcels/open-parcels](https://github.com/open-parcels/open-parcels) - Self-hosted parcel and order tracking: about 90 carriers, shipping-mail parsing, live courier map, delivery calendar, Home Assistant integration
 - [DanCue44/Talearr](https://github.com/DanCue44/Talearr) - Ebook and audiobook collection manager. A drop-in fork of Chaptarr with Hardcover metadata, recordings done right, comics and manga, and Allseerr requests.
 - [Themearr/themearr](https://github.com/Themearr/themearr) - Automatic movie theme song downloader for Plex, Jellyfin, Emby and Kodi. Reads your movie library from either Plex or Radarr and writes a theme.mp3 into every movie folder. Self-hosted, arr-style: hea
