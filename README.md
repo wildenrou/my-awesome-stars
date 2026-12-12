@@ -79,6 +79,7 @@
 
 ## C# # 
 
+- [wulfftech/wondarr](https://github.com/wulfftech/wondarr) - The *arr for single songs. Finds each song on Soulseek, YouTube Music, torrents and usenet, checks it's the right recording and files it into your library.
 - [remotesojourner/papra-companion](https://github.com/remotesojourner/papra-companion) - Adds local email ingestion and AI document processing to Papra
 - [DanCue44/Talearr](https://github.com/DanCue44/Talearr) - Ebook and audiobook collection manager. A drop-in fork of Chaptarr with Hardcover metadata, recordings done right, comics and manga, and Allseerr requests.
 - [snapetech-org/chaptarrng](https://github.com/snapetech-org/chaptarrng) - Chaptarr fork for SeerrNG ebook and audiobook requests.
@@ -139,7 +140,7 @@
 - [audiamus/BookLibConnect](https://github.com/audiamus/BookLibConnect) - A standalone Audible downloader and decrypter
 - [audiamus/AaxAudioConverter](https://github.com/audiamus/AaxAudioConverter) - Convert Audible aax files to mp3 and m4a/m4b
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers
-- [rmcrackan/Libation](https://github.com/rmcrackan/Libation) - Libation: Liberate your Library
+- [LibationOrg/Libation](https://github.com/LibationOrg/Libation) - Libation: Liberate your Library
 - [KeksBombe/jellyfin-plugin-auto-collections](https://github.com/KeksBombe/jellyfin-plugin-auto-collections) - 
 - [Whisparr/Whisparr](https://github.com/Whisparr/Whisparr) - 
 - [intro-skipper/intro-skipper](https://github.com/intro-skipper/intro-skipper) - Automatically detect and skip intro/credit sequences in Jellyfin
@@ -313,6 +314,7 @@
 
 ## HTML 
 
+- [SmolinskiP/GLaSSIST](https://github.com/SmolinskiP/GLaSSIST) - Desktop voice-assistant application for Home Assistant with visual animations and VAD (Voice Activity Detection).
 - [kroeberd/mediastarr](https://github.com/kroeberd/mediastarr) - Automated media search for Sonarr & Radarr — finds missing content and quality upgrades on a configurable schedule. Web dashboard, first-run wizard, SQLite history, multi-instance support, Discord not
 - [BobHasNoSoul/jellyfin-mods](https://github.com/BobHasNoSoul/jellyfin-mods) - This is just a guide for various modifications and dumping ground for jellyfin mods so i dont have to make a new jftool for every platform and revision
 - [n00bcodr/JellyfinTweaks](https://github.com/n00bcodr/JellyfinTweaks) - A Jellyfin Plugin to force a few settings without modification of any web files.
@@ -335,6 +337,7 @@
 
 ## JavaScript 
 
+- [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
 - [PhantomPhoton/Setup-Codes](https://github.com/PhantomPhoton/Setup-Codes) - HACS custom integration that keeps pairing / setup codes for Matter, HomeKit, and Z-Wave devices and shows them in a sidebar panel
 - [ToolAndDieGuy/functions-board](https://github.com/ToolAndDieGuy/functions-board) - Every job your Home Assistant does on one board: its automations, scripts, helpers and devices, wired from their own configs. Then find what's broken, try changes in a sandbox without touching your ho
 - [kjanas/ha-homelab-map](https://github.com/kjanas/ha-homelab-map) - A live, hand-placed map of your homelab for Home Assistant – racks, devices, ports, disks, fans and animated network cables.
@@ -547,6 +550,10 @@
 
 ## Python 
 
+- [qu4nd/ha-todo-sync](https://github.com/qu4nd/ha-todo-sync) - Bidirectional sync of two Home Assistant to-do lists (e.g. Bring! and Alexa)
+- [Baz00k/autobrr-top-list](https://github.com/Baz00k/autobrr-top-list) - List of top movies and shows, updated daily
+- [hybridtech-br/hybrid-airtag](https://github.com/hybridtech-br/hybrid-airtag) - Home Assistant custom integration for Apple Find My network accessories, including AirTags.
+- [dapuzz/changedetection](https://github.com/dapuzz/changedetection) - Custom component homeassistant changedetector
 - [juju35/ha-findmy](https://github.com/juju35/ha-findmy) - Home Assistant integration for Apple Find My (iPhone, iPad, Mac, AirPods, AirTag) — device trackers, battery, play sound, lost mode
 - [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [oculusdrifts/HomeAssistant-rclone](https://github.com/oculusdrifts/HomeAssistant-rclone) - Use any rclone remote as a Home Assistant backup location: SFTP, WebDAV, S3, pCloud, Dropbox, Filen and more
@@ -556,7 +563,7 @@
 - [arr-mcps/autobrr-mcp](https://github.com/arr-mcps/autobrr-mcp) - Model Context Protocol for autobrr/autobrr
 - [arr-mcps/qui-mcp](https://github.com/arr-mcps/qui-mcp) - Model Context Protocol for autobrr/qui
 - [Rigare/papra-mcp](https://github.com/Rigare/papra-mcp) - MCP server for the [Papra](https://papra.app) document management API.
-- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - CROW 2.0, the brain engine: files your documents and your agents' memories into linked Markdown notes you can read, and every answer cites them, with the version in force. Python library, web page, CL
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [SokolskyNikita/mysa-homeassistant](https://github.com/SokolskyNikita/mysa-homeassistant) - Home Assistant / HACS integration for Mysa thermostats, powered by mysa-client. Local HomeKit control with optional cloud features.
 - [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) - Paket Tracker für Home Assistant: DHL, DPD, GLS, Hermes, UPS sowie Amazon-, eBay- und AliExpress-Bestellungen aus E-Mails – mit eigener Dashboard-Karte, Kalender und Push
 - [ha-parcel-integrations/ha-parcel-aggregator](https://github.com/ha-parcel-integrations/ha-parcel-aggregator) - Roll up every ha-parcel-integrations carrier into one set of Home Assistant sensors and events
@@ -635,7 +642,6 @@
 - [mithbarazak/jellyfin-tag-pipeline](https://github.com/mithbarazak/jellyfin-tag-pipeline) - Normalizing metadata tags on Jellyfin media for use in a machine learning recommendation engine
 - [elfhosted/newtarr](https://github.com/elfhosted/newtarr) - A sane fork of Huntarr v6.6.3 from simpler times
 - [aayusharyan/contactly](https://github.com/aayusharyan/contactly) - Syncs Google and iCloud contacts with PBX database for caller ID name lookup.
-- [SmolinskiP/GLaSSIST](https://github.com/SmolinskiP/GLaSSIST) - Desktop voice-assistant application for Home Assistant with visual animations and VAD (Voice Activity Detection).
 - [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
 - [kdana/ha-obsidian](https://github.com/kdana/ha-obsidian) - View and track your Obsidian notes and tasks directly from your Home Assistant interface
 - [nielash/cloneassistant](https://github.com/nielash/cloneassistant) - Control and monitor your recurring Rclone jobs from Home Assistant dashboards.
@@ -899,7 +905,7 @@
 - [ReagentX/imessage-exporter](https://github.com/ReagentX/imessage-exporter) - Export iMessage data + run iMessage Diagnostics
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 - [jdthomas/mysa_rs](https://github.com/jdthomas/mysa_rs) - Simple service to poll mysa for temperature and humidity and push to mqtt
-- [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Where one person's software lives.
+- [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Build and run personal apps in TypeScript on your own computer.
 - [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
 - [lencx/nofwl](https://github.com/lencx/nofwl) - NoFWL Desktop Application
 - [glotlabs/gdrive](https://github.com/glotlabs/gdrive) - Google Drive CLI Client
