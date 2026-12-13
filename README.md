@@ -576,9 +576,9 @@
 - [snfx-johaver/home-assistant-astronomy-suite](https://github.com/snfx-johaver/home-assistant-astronomy-suite) - Home Assistant custom integration for NASA APIs, space weather, NEO tracking, solar activity, ISS tracking, and astronomy dashboard cards
 - [mdeuerlein/homeassistant-icloud-fix](https://github.com/mdeuerlein/homeassistant-icloud-fix) - Unofficial patched version of the Home Assistant Apple iCloud integration.
 - [nukleuz80/ha_brainstorm](https://github.com/nukleuz80/ha_brainstorm) - Brainstorm Hub for Home Assistant: capture ideas and tasks by voice (Alexa, Siri, Assist) with a list card and an interactive mind map card
-- [nadeo360/friedafetch-mail](https://github.com/nadeo360/friedafetch-mail) - Frieda Postfach – inbox rules, push delivery and a daily overview for the Frieda iCloud connector (Home Assistant, HACS)
+- [nadeo360/friedafetch-mail](https://github.com/nadeo360/friedafetch-mail) - Frieda Postfach – inbox rules, push delivery, parcels and a daily overview for the Frieda mail connector (iCloud, Gmail, IMAP …; Home Assistant, HACS)
 - [dbustosrc/yale-access-manager](https://github.com/dbustosrc/yale-access-manager) - Native Home Assistant access management for compatible Yale/August locks, packaged for HACS.
-- [nadeo360/friedafetch](https://github.com/nadeo360/friedafetch) - Frieda – MCP connector for iCloud: calendars, contacts, mail and notes for Home Assistant (HACS integration)
+- [nadeo360/friedafetch](https://github.com/nadeo360/friedafetch) - Frieda – MCP connector for iCloud and many more: calendars, contacts, mail and notes for Home Assistant (HACS integration)
 - [ljmerza/tracking-numbers](https://github.com/ljmerza/tracking-numbers) - Home Assistant tracking numbers sensor for collecting tracking numbers from over 60 providers.
 - [hudsonbrendon/jbl-charge5](https://github.com/hudsonbrendon/jbl-charge5) - Home Assistant integration for the JBL Charge 5 (battery over BLE)
 - [boced66/ha-icalendar](https://github.com/boced66/ha-icalendar) - Generates an iCalendar (.ics) link that you can use to view your Home Assistant calendars in another app
