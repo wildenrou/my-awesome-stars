@@ -767,6 +767,7 @@
 
 ## home-assistant 
 
+- [nickneos/slskd-ha](https://github.com/nickneos/slskd-ha) - A custom Home Assistant integration for monitoring and controlling a slskd instance via its REST API
 - [qu4nd/ha-todo-sync](https://github.com/qu4nd/ha-todo-sync) - Bidirectional sync of two Home Assistant to-do lists (e.g. Bring! and Alexa)
 - [hybridtech-br/hybrid-airtag](https://github.com/hybridtech-br/hybrid-airtag) - Home Assistant custom integration for Apple Find My network accessories, including AirTags.
 - [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
@@ -2007,7 +2008,7 @@
 - [fiso64/sockseek](https://github.com/fiso64/sockseek) - Self-hosted client for Soulseek with powerful features.
 - [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) - Dreeve is a self-hosted, open-source dashboard for your sports and fitness data
 - [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!
-- [0x2E/fusion](https://github.com/0x2E/fusion) - A lightweight, self-hosted friendly RSS reader
+- [0x2E/fusion](https://github.com/0x2E/fusion) - Clean, distraction-free RSS reader you can self-host in seconds
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History)
 - [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) - File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.
 - [sentriz/gonic](https://github.com/sentriz/gonic) - music streaming server / free-software subsonic server API implementation
