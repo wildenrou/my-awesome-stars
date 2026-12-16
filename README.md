@@ -78,6 +78,7 @@
 
 ## C# # 
 
+- [Jacob-Noah/jellyfin-prefer-original-release-music-metadata](https://github.com/Jacob-Noah/jellyfin-prefer-original-release-music-metadata) - A simple plugin to force Jellyfin to utilize original release date over date metadata in music where possible. Re-release CDs and compilations should not need to mean improper sorting!
 - [wulfftech/wondarr](https://github.com/wulfftech/wondarr) - The *arr for single songs. Finds each song on Soulseek, YouTube Music, torrents and usenet, checks it's the right recording and files it into your library.
 - [remotesojourner/papra-companion](https://github.com/remotesojourner/papra-companion) - Adds local email ingestion and AI document processing to Papra
 - [DanCue44/Talearr](https://github.com/DanCue44/Talearr) - Ebook and audiobook collection manager. A drop-in fork of Chaptarr with Hardcover metadata, recordings done right, comics and manga, and Allseerr requests.
@@ -285,6 +286,7 @@
 - [SmilyOrg/photofield](https://github.com/SmilyOrg/photofield) - A self-hosted non-invasive single-binary photo gallery with a focus on speed and simplicity.
 - [paldab/commafeed-sync](https://github.com/paldab/commafeed-sync) - 
 - [henrygd/beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring with historical data, docker stats, and alerts.
+- [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) - 🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool
 - [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) - 📂 Web File Browser
 - [FrenchGithubUser/Dasharr](https://github.com/FrenchGithubUser/Dasharr) - Dashboard of your indexers' usage
 - [icereed/paperless-gpt](https://github.com/icereed/paperless-gpt) - Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI
@@ -545,6 +547,7 @@
 
 ## Python 
 
+- [nickneos/slskd-ha](https://github.com/nickneos/slskd-ha) - A custom Home Assistant integration for monitoring and controlling a slskd instance via its REST API
 - [qu4nd/ha-todo-sync](https://github.com/qu4nd/ha-todo-sync) - Bidirectional sync of two Home Assistant to-do lists (e.g. Bring! and Alexa)
 - [Baz00k/autobrr-top-list](https://github.com/Baz00k/autobrr-top-list) - List of top movies and shows, updated daily
 - [hybridtech-br/hybrid-airtag](https://github.com/hybridtech-br/hybrid-airtag) - Home Assistant custom integration for Apple Find My network accessories, including AirTags.
@@ -895,7 +898,6 @@
 - [UwUDev/francisca](https://github.com/UwUDev/francisca) - High-performance indexer for services using the U2P system written in Rust
 - [regulatedsyntax/qbfrt](https://github.com/regulatedsyntax/qbfrt) - qBittorrent fastresume tools
 - [pkolaczk/fclones](https://github.com/pkolaczk/fclones) - Efficient Duplicate File Finder
-- [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) - 🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [ReagentX/imessage-exporter](https://github.com/ReagentX/imessage-exporter) - Export iMessage data + run iMessage Diagnostics
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
@@ -1074,7 +1076,7 @@
 - [t0bst4r/home-assistant-matter-hub](https://github.com/t0bst4r/home-assistant-matter-hub) - Publish your Home-Assistant Instance using Matter.
 - [Luligu/matterbridge-hass](https://github.com/Luligu/matterbridge-hass) - Matterbridge Home Assistant plugin
 - [thlucas1/spotifyplus_card](https://github.com/thlucas1/spotifyplus_card) - Home Assistant UI card that supports features unique to the SpotifyPlus custom integration.
-- [0x2E/fusion](https://github.com/0x2E/fusion) - A lightweight, self-hosted friendly RSS reader
+- [0x2E/fusion](https://github.com/0x2E/fusion) - Clean, distraction-free RSS reader you can self-host in seconds
 - [mikevanes/spotify-card-v2](https://github.com/mikevanes/spotify-card-v2) - Spotify playlist card for Home Assistant card
 - [Qwyntex/doubleshift](https://github.com/Qwyntex/doubleshift) - Obsidian Plugin to open the command palette by pressing shift twice
 - [pavlobu/deskreen](https://github.com/pavlobu/deskreen) - Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
