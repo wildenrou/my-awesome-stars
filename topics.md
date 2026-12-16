@@ -1302,6 +1302,7 @@
 
 ## others 
 
+- [Jacob-Noah/jellyfin-prefer-original-release-music-metadata](https://github.com/Jacob-Noah/jellyfin-prefer-original-release-music-metadata) - A simple plugin to force Jellyfin to utilize original release date over date metadata in music where possible. Re-release CDs and compilations should not need to mean improper sorting!
 - [Baz00k/autobrr-top-list](https://github.com/Baz00k/autobrr-top-list) - List of top movies and shows, updated daily
 - [dapuzz/changedetection](https://github.com/dapuzz/changedetection) - Custom component homeassistant changedetector
 - [baabaadeftly/FindMySyncMQTT](https://github.com/baabaadeftly/FindMySyncMQTT) - Attempt to bring the code up to speed for latest HA
