@@ -169,6 +169,7 @@
 - [web](#web)
 - [webapp](#webapp)
 - [website](#website)
+- [whatsapp](#whatsapp)
 - [windows](#windows)
 - [windows-11](#windows-11)
 - [workflow](#workflow)
@@ -215,6 +216,7 @@
 
 ## ai-agents 
 
+- [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 - [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) - Set Up an AI-Powered Full-Service Law Firm in 90 Seconds
 - [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
@@ -510,10 +512,13 @@
 
 ## docker 
 
+- [etnperlong/docker-beeper](https://github.com/etnperlong/docker-beeper) - Unofficial Beeper Desktop container with browser access powered by Selkies.
+- [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 - [wulfftech/wondarr](https://github.com/wulfftech/wondarr) - The *arr for single songs. Finds each song on Soulseek, YouTube Music, torrents and usenet, checks it's the right recording and files it into your library.
 - [juju35/ha-system-hub](https://github.com/juju35/ha-system-hub) - Home Assistant admin hub in one sidebar panel: System Monitor, Home Assistant's Docker containers, Marketplace updates, Integration Watchdog, batteries, Git Sync, failed automations and orphaned entit
 - [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [arkeep-io/arkeep](https://github.com/arkeep-io/arkeep) - Self-hosted backup management for multiple servers. Built on Restic and Rclone, with Docker volume discovery and a central web UI.
+- [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Enhanced drop-in fork of Audiobookshelf with EPUB3 Read-Along, multi-profile switching, parental controls & PINs, Smart Collections, Audible & 5-star ratings, rich Discord webhooks, custom themes, and
 - [open-parcels/open-parcels](https://github.com/open-parcels/open-parcels) - Self-hosted parcel and order tracking: about 90 carriers, shipping-mail parsing, live courier map, delivery calendar, Home Assistant integration
 - [Themearr/themearr](https://github.com/Themearr/themearr) - Automatic movie theme song downloader for Plex, Jellyfin, Emby and Kodi. Reads your movie library from either Plex or Radarr and writes a theme.mp3 into every movie folder. Self-hosted, arr-style: hea
 - [KirovAir/muxarr](https://github.com/KirovAir/muxarr) - Quick and easy way to strip unwanted audio and subtitle tracks from your media files.
@@ -1138,6 +1143,7 @@
 
 ## mcp 
 
+- [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 - [bardesss/arr-mcp](https://github.com/bardesss/arr-mcp) - One MCP server for the whole self-hosted media stack: Radarr, Sonarr, Whisparr, Lidarr, Prowlarr, Bazarr, Jellyfin, Emby, Plex, Seerr, SABnzbd, NZBGet, Transmission, qBittorrent, Deluge, Profilarr, Cl
 - [henfrydls/actual-budget-mcp](https://github.com/henfrydls/actual-budget-mcp) - MCP server for Actual Budget. Query and manage your personal finances through Claude
 - [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
@@ -1310,7 +1316,6 @@
 - [arr-mcps/autobrr-mcp](https://github.com/arr-mcps/autobrr-mcp) - Model Context Protocol for autobrr/autobrr
 - [arr-mcps/qui-mcp](https://github.com/arr-mcps/qui-mcp) - Model Context Protocol for autobrr/qui
 - [Rigare/papra-mcp](https://github.com/Rigare/papra-mcp) - MCP server for the [Papra](https://papra.app) document management API.
-- [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Self-hosted audiobook and podcast server
 - [davilaa/ds-sc5b-uas-arbiter](https://github.com/davilaa/ds-sc5b-uas-arbiter) - Unraid plugin for the Sabrent DS-SC5B 5-bay USB enclosure: use all five bays in your Unraid array without UAS resets during parity checks and rebuilds. Auto-built for every Unraid release.
 - [johnpwhite/unraid-plg-connections](https://github.com/johnpwhite/unraid-plg-connections) - An Unraid plugin that gives you a single page of all external connections to you box
 - [remotesojourner/papra-companion](https://github.com/remotesojourner/papra-companion) - Adds local email ingestion and AI document processing to Papra
@@ -1698,7 +1703,7 @@
 - [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) - Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everythi
 - [DyonR/bitmagnet-unraid](https://github.com/DyonR/bitmagnet-unraid) - A guide on how to setup bitmagnet on Unraid
 - [leafac/kill-the-newsletter](https://github.com/leafac/kill-the-newsletter) - Convert email newsletters into Atom feeds
-- [custom-cards/spotify-card](https://github.com/custom-cards/spotify-card) - Spotify playlist card for Home Assistant card
+- [custom-cards/spotify-card](https://github.com/custom-cards/spotify-card) - 🎵 Spotify playlist card for Home Assistant
 - [waffelheld/dlink-device-tracker](https://github.com/waffelheld/dlink-device-tracker) - Device Tracker for D-Link Routers/APs for Home Assistant using HNAP
 - [ageof/MyDlink-API-Python](https://github.com/ageof/MyDlink-API-Python) - MyDlink Cloud Python API
 - [doudz/homeassistant-myjdownloader](https://github.com/doudz/homeassistant-myjdownloader) - myjdownloader integration for home assistant
@@ -1976,10 +1981,13 @@
 
 ## self-hosted 
 
+- [etnperlong/docker-beeper](https://github.com/etnperlong/docker-beeper) - Unofficial Beeper Desktop container with browser access powered by Selkies.
+- [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 - [wulfftech/wondarr](https://github.com/wulfftech/wondarr) - The *arr for single songs. Finds each song on Soulseek, YouTube Music, torrents and usenet, checks it's the right recording and files it into your library.
 - [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
 - [arkeep-io/arkeep](https://github.com/arkeep-io/arkeep) - Self-hosted backup management for multiple servers. Built on Restic and Rclone, with Docker volume discovery and a central web UI.
 - [bardesss/arr-mcp](https://github.com/bardesss/arr-mcp) - One MCP server for the whole self-hosted media stack: Radarr, Sonarr, Whisparr, Lidarr, Prowlarr, Bazarr, Jellyfin, Emby, Plex, Seerr, SABnzbd, NZBGet, Transmission, qBittorrent, Deluge, Profilarr, Cl
+- [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Enhanced drop-in fork of Audiobookshelf with EPUB3 Read-Along, multi-profile switching, parental controls & PINs, Smart Collections, Audible & 5-star ratings, rich Discord webhooks, custom themes, and
 - [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only write
 - [open-parcels/open-parcels](https://github.com/open-parcels/open-parcels) - Self-hosted parcel and order tracking: about 90 carriers, shipping-mail parsing, live courier map, delivery calendar, Home Assistant integration
 - [DanCue44/Talearr](https://github.com/DanCue44/Talearr) - Ebook and audiobook collection manager. A drop-in fork of Chaptarr with Hardcover metadata, recordings done right, comics and manga, and Allseerr requests.
@@ -2181,6 +2189,10 @@
 
 - [Themerr/ThemerrDB](https://github.com/Themerr/ThemerrDB) - Theme song database for movies, tv shows, and video games.
 - [RealFascinated/sharex-php-uploader](https://github.com/RealFascinated/sharex-php-uploader) - This is a PHP script that lets you easily upload screenshots taken with the ShareX app to your website. ShareX is a popular screenshot tool for Windows that allows you to take screenshots, annotate th
+
+## whatsapp 
+
+- [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 
 ## windows 
 
