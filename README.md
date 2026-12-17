@@ -244,6 +244,7 @@
 
 ## Dockerfile 
 
+- [etnperlong/docker-beeper](https://github.com/etnperlong/docker-beeper) - Unofficial Beeper Desktop container with browser access powered by Selkies.
 - [ZoeyVid/docker-socket-proxy](https://github.com/ZoeyVid/docker-socket-proxy) - Proxy over your Docker socket to restrict which requests it accepts
 - [hotio/whisparr](https://github.com/hotio/whisparr) - 
 - [zachatrocity/docker-beeper](https://github.com/zachatrocity/docker-beeper) - A self hosted beeper desktop app running in your web browser
@@ -292,6 +293,7 @@
 - [icereed/paperless-gpt](https://github.com/icereed/paperless-gpt) - Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI
 - [stashapp/stash](https://github.com/stashapp/stash) - An organizer for your porn, written in Go.  Documentation:  https://docs.stashapp.cc
 - [ncarlier/webhookd](https://github.com/ncarlier/webhookd) - A minimalist, powerful webhook server designed to easily trigger shell scripts and run external processes via HTTP requests.
+- [0x2E/fusion](https://github.com/0x2E/fusion) - Clean, distraction-free RSS reader you can self-host in seconds
 - [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) - A Home Assistant, native app for desktop/laptop devices.
 - [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) - Easily sideload the IPA to AppleTV
 - [aetaric/checkrr](https://github.com/aetaric/checkrr) - Checkrr Scans your library files for corrupt media and optionally replaces the files via sonarr and radarr
@@ -338,7 +340,7 @@
 - [PhantomPhoton/Setup-Codes](https://github.com/PhantomPhoton/Setup-Codes) - HACS custom integration that keeps pairing / setup codes for Matter, HomeKit, and Z-Wave devices and shows them in a sidebar panel
 - [ToolAndDieGuy/functions-board](https://github.com/ToolAndDieGuy/functions-board) - Every job your Home Assistant does on one board: its automations, scripts, helpers and devices, wired from their own configs. Then find what's broken, try changes in a sandbox without touching your ho
 - [kjanas/ha-homelab-map](https://github.com/kjanas/ha-homelab-map) - A live, hand-placed map of your homelab for Home Assistant – racks, devices, ports, disks, fans and animated network cables.
-- [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Self-hosted audiobook and podcast server
+- [donkevlar/audiobookshelf-plus](https://github.com/donkevlar/audiobookshelf-plus) - Enhanced drop-in fork of Audiobookshelf with EPUB3 Read-Along, multi-profile switching, parental controls & PINs, Smart Collections, Audible & 5-star ratings, rich Discord webhooks, custom themes, and
 - [juju35/ha-parcel](https://github.com/juju35/ha-parcel) - Home Assistant integration for Parcel: track and add deliveries, with a bundled Lovelace card
 - [JohannDeon/jellyfin-plugin-theme-studio](https://github.com/JohannDeon/jellyfin-plugin-theme-studio) - 
 - [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) - Set Up an AI-Powered Full-Service Law Firm in 90 Seconds
@@ -915,6 +917,7 @@
 
 ## Shell 
 
+- [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 - [dcybeldesign/ha-mpd-bluetooth-bridge](https://github.com/dcybeldesign/ha-mpd-bluetooth-bridge) - Connect any Bluetooth speaker to Home Assistant as a native media_player, with optional MPD/Music Assistant support.
 - [R3yn4ld/ca.mover.tuning](https://github.com/R3yn4ld/ca.mover.tuning) - 
 - [ambient-home-systems/ha-codex](https://github.com/ambient-home-systems/ha-codex) - Codex app that runs in Home Assistant OS as an app.
@@ -1076,7 +1079,6 @@
 - [t0bst4r/home-assistant-matter-hub](https://github.com/t0bst4r/home-assistant-matter-hub) - Publish your Home-Assistant Instance using Matter.
 - [Luligu/matterbridge-hass](https://github.com/Luligu/matterbridge-hass) - Matterbridge Home Assistant plugin
 - [thlucas1/spotifyplus_card](https://github.com/thlucas1/spotifyplus_card) - Home Assistant UI card that supports features unique to the SpotifyPlus custom integration.
-- [0x2E/fusion](https://github.com/0x2E/fusion) - Clean, distraction-free RSS reader you can self-host in seconds
 - [mikevanes/spotify-card-v2](https://github.com/mikevanes/spotify-card-v2) - Spotify playlist card for Home Assistant card
 - [Qwyntex/doubleshift](https://github.com/Qwyntex/doubleshift) - Obsidian Plugin to open the command palette by pressing shift twice
 - [pavlobu/deskreen](https://github.com/pavlobu/deskreen) - Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
@@ -1086,7 +1088,7 @@
 - [jbrodriguez/unbalance](https://github.com/jbrodriguez/unbalance) - Go/React/Tailwind app to move folders/files between Unraid disks
 - [rabrain/ai-chat](https://github.com/rabrain/ai-chat) - Open AI Chat Bot in the Menu Bar: ChatGPT desktop app for Windows, Mac, and Linux
 - [leafac/kill-the-newsletter](https://github.com/leafac/kill-the-newsletter) - Convert email newsletters into Atom feeds
-- [custom-cards/spotify-card](https://github.com/custom-cards/spotify-card) - Spotify playlist card for Home Assistant card
+- [custom-cards/spotify-card](https://github.com/custom-cards/spotify-card) - 🎵 Spotify playlist card for Home Assistant
 - [ciotlosm/lovelace-thermostat-dark-card](https://github.com/ciotlosm/lovelace-thermostat-dark-card) - 🌡 Thermostat card with a round and black feel to it
 - [PascalLuginbuehl/home-assistant-tray-menu](https://github.com/PascalLuginbuehl/home-assistant-tray-menu) - An app to interact with Home Assistant in the Windows System Tray
 - [Nerivec/z2m-ember-helper](https://github.com/Nerivec/z2m-ember-helper) - Get a better understanding of your Zigbee network using Zigbee2MQTT with Ember driver (for EmberZNet-based adapter).
