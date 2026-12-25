@@ -755,7 +755,7 @@
 - [Limych/ha-average](https://github.com/Limych/ha-average) - Average Sensor for Home Assistant
 - [pluwen/awesome-testflight-link](https://github.com/pluwen/awesome-testflight-link) - Collection of Testflight public app link（iOS/iPad OS/macOS/tvOS/visionOS）
 - [dylandoamaral/trakt-integration](https://github.com/dylandoamaral/trakt-integration) - A Trakt integration for Home Assistant compatible with upcoming media card
-- [rix1337/Quasarr](https://github.com/rix1337/Quasarr) - Quasarr emulates a Newznab indexer and a SABnzbd download client so Radarr, Sonarr, Lidarr, and Magazarr can find releases and send them to JDownloader. It handles CAPTCHA-protected links, too. No NZB
+- [rix1337/Quasarr](https://github.com/rix1337/Quasarr) - Quasarr emulates a Newznab indexer and a SABnzbd download client so Radarr, Sonarr, Lidarr, and Magazarr can find releases and send them to JDownloader, Haul, or pyLoad. It handles CAPTCHA-protected l
 - [blacktwin/JBOPS](https://github.com/blacktwin/JBOPS) - Just a Bunch Of Plex Scripts
 - [Sian-Lee-SA/Home-Assistant-Switch-Manager](https://github.com/Sian-Lee-SA/Home-Assistant-Switch-Manager) - Switch manager is a centralised component to handle button pushes for your wireless switches. This includes anything passed through the event bus. The component relies on switch blueprints which is ea
 - [hugobloem/stateful_scenes](https://github.com/hugobloem/stateful_scenes) - Stateful Scenes in Home Assistant (Home Kit scene compatible)
