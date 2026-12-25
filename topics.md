@@ -1641,7 +1641,7 @@
 - [Darklyter/StashPlexAgent.bundle](https://github.com/Darklyter/StashPlexAgent.bundle) - Plex agent for Stash metadata
 - [input-leap/input-leap](https://github.com/input-leap/input-leap) - Open-source KVM software
 - [SpaceinvaderOne/Custom-Tabs-Super](https://github.com/SpaceinvaderOne/Custom-Tabs-Super) - 
-- [rix1337/Quasarr](https://github.com/rix1337/Quasarr) - Quasarr emulates a Newznab indexer and a SABnzbd download client so Radarr, Sonarr, Lidarr, and Magazarr can find releases and send them to JDownloader. It handles CAPTCHA-protected links, too. No NZB
+- [rix1337/Quasarr](https://github.com/rix1337/Quasarr) - Quasarr emulates a Newznab indexer and a SABnzbd download client so Radarr, Sonarr, Lidarr, and Magazarr can find releases and send them to JDownloader, Haul, or pyLoad. It handles CAPTCHA-protected l
 - [CallMeBruce/nightwalker](https://github.com/CallMeBruce/nightwalker) - A dark but not black qBittorrent WebUI
 - [isaacrlevin/presencelight](https://github.com/isaacrlevin/presencelight) - PresenceLight is a solution to broadcast your various statuses to light bulbs.
 - [t0bst4r/home-assistant-matter-hub](https://github.com/t0bst4r/home-assistant-matter-hub) - Publish your Home-Assistant Instance using Matter.
