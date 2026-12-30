@@ -848,7 +848,7 @@
 - [tsunglung/UberEats](https://github.com/tsunglung/UberEats) - Uber Eats for Home Assistant
 - [hiall-fyi/ha-cleanup](https://github.com/hiall-fyi/ha-cleanup) - 🧹 Home Assistant cleanup script - Remove orphaned entities, clean registries, purge old database records
 - [M4RC-XX/homeassistant_ticktick_todo](https://github.com/M4RC-XX/homeassistant_ticktick_todo) - Unofficial but powerful Home Assistant integration for TickTick. This integration uses the native todo platform to bring your tasks directly into your smart home dashboard.
-- [gregt1993/Health_Bridge](https://github.com/gregt1993/Health_Bridge) - Health Bridge: the Home Assistant integration for Health Assistant Link (Apple Health and Apple Watch to Home Assistant) and Phone Assistant Link (Screen Time). Install through HACS.
+- [gregt1993/Health_Bridge](https://github.com/gregt1993/Health_Bridge) - Health Bridge: the Home Assistant integration for Health Assistant Link (Apple Health and Apple Watch to Home Assistant) and Phone Assistant Link (Screen Time). Install from the Home Assistant Marketp
 - [KipK/ha_entity_explorer](https://github.com/KipK/ha_entity_explorer) - A standalone web application to explore and visualize data history of any Home Assistant entity and its attributes
 - [GaillardTom/SherbrookePoubelle-HA](https://github.com/GaillardTom/SherbrookePoubelle-HA) - Integration pour le calendrier des poubelles dans home assistant pour la ville de sherbrooke.
 - [Perrotn/homeassistant-stm](https://github.com/Perrotn/homeassistant-stm) - Home Assistant integration for STM (Société de transport de Montréal) real-time transit data
@@ -987,7 +987,7 @@
 ## ios 
 
 - [vgmoose/OpenBackupExtractor](https://github.com/vgmoose/OpenBackupExtractor) - A free program for extracting data (like voicemails) from iPhone and iPad backups.
-- [gregt1993/Health_Bridge](https://github.com/gregt1993/Health_Bridge) - Health Bridge: the Home Assistant integration for Health Assistant Link (Apple Health and Apple Watch to Home Assistant) and Phone Assistant Link (Screen Time). Install through HACS.
+- [gregt1993/Health_Bridge](https://github.com/gregt1993/Health_Bridge) - Health Bridge: the Home Assistant integration for Health Assistant Link (Apple Health and Apple Watch to Home Assistant) and Phone Assistant Link (Screen Time). Install from the Home Assistant Marketp
 - [Jozwiaczek/iphone-alarms-sync](https://github.com/Jozwiaczek/iphone-alarms-sync) - Sync Apple alarms from iPhone, iPad and Mac to Home Assistant with the Shortcuts app
 - [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) - Native Jellyfin Client for iOS and tvOS
 - [streamyfin/streamyfin](https://github.com/streamyfin/streamyfin) - A modern Jellyfin client built with Expo
