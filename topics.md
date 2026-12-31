@@ -118,7 +118,6 @@
 - [others](#others)
 - [p2p](#p2p)
 - [package-manager](#package-manager)
-- [phishing](#phishing)
 - [php](#php)
 - [postgresql](#postgresql)
 - [powershell](#powershell)
@@ -782,6 +781,7 @@
 
 ## home-assistant 
 
+- [ha-parcel-integrations/ha-dragonfly](https://github.com/ha-parcel-integrations/ha-dragonfly) - Track Dragonfly Shipping parcels in Home Assistant
 - [nickneos/slskd-ha](https://github.com/nickneos/slskd-ha) - A custom Home Assistant integration for monitoring and controlling a slskd instance via its REST API
 - [qu4nd/ha-todo-sync](https://github.com/qu4nd/ha-todo-sync) - Bidirectional sync of two Home Assistant to-do lists (e.g. Bring! and Alexa)
 - [hybridtech-br/hybrid-airtag](https://github.com/hybridtech-br/hybrid-airtag) - Home Assistant custom integration for Apple Find My network accessories, including AirTags.
@@ -818,7 +818,7 @@
 - [boced66/ha-icalendar](https://github.com/boced66/ha-icalendar) - Generates an iCalendar (.ics) link that you can use to view your Home Assistant calendars in another app
 - [joseluis9595/lovelace-navbar-card](https://github.com/joseluis9595/lovelace-navbar-card) - Custom lovelace card that displays a bottom nav in mobile devices, and a side nav in desktop devices for easy navigation.
 - [Mincka/spotcast](https://github.com/Mincka/spotcast) - Start and transfer Spotify playback on idle Chromecast and Connect devices, on top of the official Home Assistant Spotify integration.
-- [JeanMarc-Labs/ha-config-auditor](https://github.com/JeanMarc-Labs/ha-config-auditor) - Home Assistant Config Auditor (H.A.C.A) Custom Integration
+- [JeanMarc-Labs/ha-config-auditor](https://github.com/JeanMarc-Labs/ha-config-auditor) - Audits your automations, scripts, scenes, entities, dashboards and database, gives a health score, and fixes issues with a preview and a backup. In 13 languages.
 - [JakubWawrzola/deskmate](https://github.com/JakubWawrzola/deskmate) - Your computers in Home Assistant: a desktop app for Windows and Linux, a Windows service, a Linux daemon and a Stream Deck plugin, over its own encrypted integration (no MQTT broker needed). x64 and A
 - [nathan-gs/ha-map-card](https://github.com/nathan-gs/ha-map-card) - A Map Card for Home Assistant
 - [ClusterM/localtuya_rc](https://github.com/ClusterM/localtuya_rc) - Tuya universal remote control device Home Assistant integration
@@ -1135,7 +1135,6 @@
 
 ## malware 
 
-- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 - [yokoffing/NextDNS-Config](https://github.com/yokoffing/NextDNS-Config) - Setup guide for NextDNS, a DoH proxy with advanced capabilities
 
 ## markdown 
@@ -1813,10 +1812,6 @@
 
 - [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) - UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
 
-## phishing 
-
-- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
-
 ## php 
 
 - [causefx/Organizr](https://github.com/causefx/Organizr) - HTPC/Homelab Services Organizer - Written in PHP
@@ -1839,7 +1834,6 @@
 
 - [anym001/healthlog](https://github.com/anym001/healthlog) - Self-hosted Apple Health analysis on your own hardware — no cloud, no tracking
 - [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) - Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. 
-- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 - [yokoffing/NextDNS-Config](https://github.com/yokoffing/NextDNS-Config) - Setup guide for NextDNS, a DoH proxy with advanced capabilities
 - [lissy93/web-check](https://github.com/lissy93/web-check) - 🕵️‍♂️ All-in-one OSINT tool for analysing any website
 - [awesome-scripts/awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) - 📖  A curated list of Awesome Userscripts.
@@ -1868,7 +1862,7 @@
 
 - [juju35/ha-findmy](https://github.com/juju35/ha-findmy) - Home Assistant integration for Apple Find My (iPhone, iPad, Mac, AirPods, AirTag) — device trackers, battery, play sound, lost mode
 - [thomasbeckert-mab/mailguard](https://github.com/thomasbeckert-mab/mailguard) - Self-hosted spam filter for IMAP mailboxes – whitelists, blacklists, heuristics and DNSBL (Docker/Unraid)
-- [JeanMarc-Labs/ha-config-auditor](https://github.com/JeanMarc-Labs/ha-config-auditor) - Home Assistant Config Auditor (H.A.C.A) Custom Integration
+- [JeanMarc-Labs/ha-config-auditor](https://github.com/JeanMarc-Labs/ha-config-auditor) - Audits your automations, scripts, scenes, entities, dashboards and database, gives a health score, and fixes issues with a preview and a backup. In 13 languages.
 - [lonlazer/ha-alexa-todo-lists](https://github.com/lonlazer/ha-alexa-todo-lists) - Sync Alexa To-Do and Shopping list with Home Assistant
 - [coaxk/subarr](https://github.com/coaxk/subarr) - The coordination, measurement, and quality layer that subgen never had. A peer service for the *arr family that adds calibrated audio-language detection, provider success leaderboards, and (v1.1) an i
 - [dinglebear-ai/unraid](https://github.com/dinglebear-ai/unraid) - Query, monitor, and manage Unraid servers via GraphQL API through MCP tools. Supports system info, Docker, VMs, array/parity, notifications, plugins, rclone, and live telemetry.
@@ -1898,7 +1892,7 @@
 - [StuffAnThings/qbit_manage](https://github.com/StuffAnThings/qbit_manage) - This tool will help manage tedious tasks in qBittorrent and automate them. Tag, categorize, remove Orphaned data, remove unregistered torrents and much much more.
 - [oscarb/relative-brightness-light-group](https://github.com/oscarb/relative-brightness-light-group) - Light group for Home Assistant that maintains relative brightness between lights as group brightness is changed.
 - [elecnix/ticktick-scenes](https://github.com/elecnix/ticktick-scenes) - TickTick Scenes for Home Assistant
-- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A realtime speech transcription and translation application using Whisper OpenAI and free translation API. Interface made using Tkinter. Code written fully in Python.
+- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A native, cross-platform desktop app for real-time speech transcription, translation, dictation, Speech-to-Speech, and batch subtitle editing. Powered by local & cloud ASR/LLM engines with a Fluent De
 - [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa) - 🏠🤖 Python API for TP-Link smarthome products
 - [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) - A full featured Thermostat for Home Assistant: presets, window, motion, presence and overpowering management
 - [caronc/apprise](https://github.com/caronc/apprise) - Apprise - Push Notifications that work with just about every platform!
@@ -1981,6 +1975,7 @@
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
+- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A native, cross-platform desktop app for real-time speech transcription, translation, dictation, Speech-to-Speech, and batch subtitle editing. Powered by local & cloud ASR/LLM engines with a Fluent De
 
 ## science 
 
