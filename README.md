@@ -40,6 +40,7 @@
 - [Shell](#shell)
 - [Svelte](#svelte)
 - [Swift](#swift)
+- [Text](#text)
 - [TypeScript](#typescript)
 - [Vue](#vue)
 
@@ -510,7 +511,7 @@
 - [L1ghtmann/libimobiledevice](https://github.com/L1ghtmann/libimobiledevice) - A cross-platform protocol library to communicate with iOS devices
 - [poochie89/SnipDo-Extensions](https://github.com/poochie89/SnipDo-Extensions) - SnipDo extensions and advanced guide
 - [MLBAMGames/NHLGames](https://github.com/MLBAMGames/NHLGames) - Watch NHL.tv, official NHL games streams in HD at 60fps, for free with the NHLGames application on Windows.
-- [michalleptuch/calendar-flyout](https://github.com/michalleptuch/calendar-flyout) - Official issue-only repo for Calendar Flyout
+- [michalleptuch/CalendarFlyout](https://github.com/michalleptuch/CalendarFlyout) - Official issue-only repo for Calendar Flyout
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
 
 ## PHP 
@@ -994,6 +995,10 @@
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) - Run iOS apps without actually installing them!
 - [MartinPham/FindMySync](https://github.com/MartinPham/FindMySync) - 
 - [ts1/BLEUnlock](https://github.com/ts1/BLEUnlock) - Lock/unlock your Mac with your iPhone, Apple Watch, or any other Bluetooth LE devices
+
+## Text 
+
+- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 
 ## TypeScript 
 
