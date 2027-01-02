@@ -512,6 +512,7 @@
 
 ## docker 
 
+- [ProphetSe7en/clonarr](https://github.com/ProphetSe7en/clonarr) - Sync, build and manage quality profiles and custom formats for Radarr and Sonarr, powered by TRaSH-Guides.
 - [etnperlong/docker-beeper](https://github.com/etnperlong/docker-beeper) - Unofficial Beeper Desktop container with browser access powered by Selkies.
 - [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
 - [wulfftech/wondarr](https://github.com/wulfftech/wondarr) - The *arr for single songs. Finds each song on Soulseek, YouTube Music, torrents and usenet, checks it's the right recording and files it into your library.
@@ -621,6 +622,7 @@
 
 ## finance 
 
+- [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app
 - [henfrydls/actual-budget-mcp](https://github.com/henfrydls/actual-budget-mcp) - MCP server for Actual Budget. Query and manage your personal finances through Claude
 - [soloam/ha-fireflyiii-integration](https://github.com/soloam/ha-fireflyiii-integration) - FireflyIII Integration for Home Assistant
 
@@ -1326,6 +1328,7 @@
 
 ## others 
 
+- [MeshCentral-org/MeshCentral](https://github.com/MeshCentral-org/MeshCentral) - A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.
 - [bbtoff/spyglass](https://github.com/bbtoff/spyglass) - Frigate alternative webui
 - [Druidblack/Jellyfin.Plugin.Deezer](https://github.com/Druidblack/Jellyfin.Plugin.Deezer) - Metadata and images for music artists and albums from Deezer
 - [Jacob-Noah/jellyfin-prefer-original-release-music-metadata](https://github.com/Jacob-Noah/jellyfin-prefer-original-release-music-metadata) - A simple plugin to force Jellyfin to utilize original release date over date metadata in music where possible. Re-release CDs and compilations should not need to mean improper sorting!
@@ -1999,6 +2002,7 @@
 
 ## self-hosted 
 
+- [ProphetSe7en/clonarr](https://github.com/ProphetSe7en/clonarr) - Sync, build and manage quality profiles and custom formats for Radarr and Sonarr, powered by TRaSH-Guides.
 - [TurtleByte-IN/mailrules](https://github.com/TurtleByte-IN/mailrules) - Sorts incoming email over IMAP with rules in plain English. Self-hosted, AGPL-3.0.
 - [etnperlong/docker-beeper](https://github.com/etnperlong/docker-beeper) - Unofficial Beeper Desktop container with browser access powered by Selkies.
 - [aorizondo/beeper-server-docker](https://github.com/aorizondo/beeper-server-docker) - Beeper Server (headless Beeper) + bbctl self-hosted bridges + Beeper CLI in one container: 24/7 chats API, MCP and events for AI agents. No inbound ports, no database.
